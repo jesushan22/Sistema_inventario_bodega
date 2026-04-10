@@ -1,3 +1,3 @@
 REGISTROS:
-- Producto A
+- Producto A vendido
 - Producto B
